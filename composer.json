@@ -15,21 +15,21 @@
         }
     ],
     "require": {
-        "php": ">=8.2",
-        "illuminate/console": "^12.61.1|^13.12",
-        "illuminate/http": "^12.61.1|^13.12",
-        "illuminate/routing": "^12.61.1|^13.12",
-        "illuminate/support": "^12.61.1|^13.12",
-        "guzzlehttp/guzzle": "^7.12.1",
-        "monolog/monolog": "^3.9",
-        "propaganistas/laravel-phone": "^6.1"
+        "php": "^8.4",
+        "illuminate/console": "^12.78|^13.49",
+        "illuminate/http": "^12.78|^13.49",
+        "illuminate/routing": "^12.78|^13.49",
+        "illuminate/support": "^12.78|^13.49",
+        "guzzlehttp/guzzle": "^7.15.3|^8.9.1",
+        "monolog/monolog": "^3.14",
+        "propaganistas/laravel-phone": "^6.1.1"
     },
     "require-dev": {
-        "mockery/mockery": "^1.6.12",
-        "orchestra/testbench": "^10.0|^11.0",
-        "phpunit/phpunit": "^10.5.62|^11.5.50|^12.5.8|^13.1",
-        "larastan/larastan": "^3.10",
-        "laravel/pint": "^1.30"
+        "mockery/mockery": "^1.6.15",
+        "orchestra/testbench": "^10.11|^11.5.1",
+        "phpunit/phpunit": "^11.5.55|^12.5.8|^13.5.7",
+        "larastan/larastan": "^3.16",
+        "laravel/pint": "^1.33"
     },
     "autoload": {
         "psr-4": {
@@ -45,7 +45,7 @@
         "test": "vendor/bin/phpunit",
         "lint": "vendor/bin/pint --test",
         "format": "vendor/bin/pint",
-        "analyse": "vendor/bin/phpstan analyse",
+        "analyse": "vendor/bin/phpstan analyse --memory-limit=512M",
         "check": [
             "@lint",
             "@analyse",

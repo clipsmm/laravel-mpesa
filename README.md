@@ -32,7 +32,7 @@ direct to Safaricom, no intermediary gateway.
 
 ## Requirements
 
-- PHP 8.2 or newer.
+- PHP 8.4 or newer.
 - Laravel 12.61.1 or newer, or Laravel 13.12 or newer.
 - Safaricom Daraja consumer credentials and an application shortcode. Register
   an app at the [Daraja API portal](https://developer.safaricom.co.ke/) to
@@ -803,7 +803,7 @@ rather than PHPUnit's `testCamelCase` convention.
 
 `.github/workflows/ci.yml` runs on every push and pull request against
 `main`/`master`, on published releases, and manually via `workflow_dispatch`:
-a PHPUnit matrix (PHP 8.2/8.3/8.4, plus a `prefer-lowest` run on PHP 8.2),
+a PHPUnit matrix (PHP 8.4/8.5, plus a `prefer-lowest` run on PHP 8.4),
 Pint, PHPStan, and `composer audit`. The test suite uses Laravel's HTTP
 client fakes throughout and never contacts Safaricom, so it's safe to run
 without sandbox credentials.
